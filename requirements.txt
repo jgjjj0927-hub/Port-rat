@@ -1,0 +1,11 @@
+flask==3.0.3
+requests==2.32.3
+pyautogui==0.9.54
+pillow==10.4.0
+pyperclip==1.9.0
+pycaw==20240210
+comtypes==1.4.6
+miniupnpc==2.2.8
+mss==9.0.1
+psutil==6.0.0
+screeninfo==0.8.1
